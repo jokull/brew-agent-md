@@ -1,0 +1,31 @@
+{
+  "name": "brew-agent-md",
+  "version": "0.1.0",
+  "description": "Generate capability-aware AGENTS.md and CLAUDE.md guidance from Homebrew CLI tools.",
+  "type": "module",
+  "bin": {
+    "brew-agent-md": "bin/brew-agent-md.js"
+  },
+  "files": [
+    "bin",
+    "docs",
+    "lib",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "lint": "node --check bin/brew-agent-md.js && node --check lib/catalog.js && node --check lib/generate.js"
+  },
+  "keywords": [
+    "homebrew",
+    "agents-md",
+    "claude-md",
+    "codex",
+    "cli"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
